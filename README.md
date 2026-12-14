@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Parsa Vafaee
 
-<!--
-**parsa-vafaee/parsa-vafaee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Information Systems student at the University of Windsor (Windsor, Ontario), working toward a career as a data analyst.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I turn raw data into clear dashboards and reports that people can use to make decisions.
+
+## Skills
+
+Excel, SQL, Power BI, Python (learning and building every week)
+
+## Current project: Sports Performance Dashboard
+
+I am building an athlete performance analytics dashboard for university sports teams. It cleans and combines testing data from several devices and shows it to coaches in simple, interactive views.
+
+Details are in the repository: [sports-performance-dashboard](https://github.com/parsa-vafaee/sports-performance-dashboard)
+
+## Looking for
+
+Research assistant and part-time opportunities in data analysis in the Windsor area.
+
+## Background
+
+I moved to Canada from Mashhad, Iran in 2026. Before that I played competitive basketball for many years, which taught me discipline and teamwork.
